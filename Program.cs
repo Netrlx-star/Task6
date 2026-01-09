@@ -17,9 +17,9 @@ namespace Task6
             var union = A.Union(B);
             var difference = A.Except(B);
 
-            Console.WriteLine("Intersection: " + string.Join(" ", insersection));
-            Console.WriteLine("Union: " + string.Join(" ", union));
-            Console.WriteLine("Difference A - B: " + string.Join(" ", difference));
+            Console.WriteLine("Intersection: " + string.Join(" ", insersection.OrderBy(x => x)));
+            Console.WriteLine("Union: " + string.Join(" ", union.OrderBy(x => x)));
+            Console.WriteLine("Difference A - B: " + string.Join(" ", difference.OrderBy(x => x)));
         }
     }
 }
